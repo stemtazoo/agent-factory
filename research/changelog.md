@@ -95,3 +95,7 @@ claim deployment, real-device or screen-reader verification.
 Method: [repeated-failure validation](../docs/patterns/repeated-failure-validation.md).
 No always-on rules or global templates are expanded. Other registered agents are
 unchanged; apply the method only if their own repeated failures justify it.
+
+## 2026-12-10 — Evidence-led harness and retrieval pilot
+
+See [dated evidence review](2026-12-10-harness-review.md) for primary sources, research limitations and adoption decisions. Added optional harness and candidate retrieval evaluation patterns, with discovery links in the README, audit and template. No always-on instructions, registered child repositories or infrastructure changed. Local pilot results remain pending.
