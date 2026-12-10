@@ -45,6 +45,12 @@ agent-factory/
 └── research/
 ```
 
+## Optional implementation patterns
+
+- [Evidence-led agent harness](docs/patterns/evidence-led-harness.md): evaluation, continuity, tool boundaries and feedback.
+- [Retrieval and search evaluation](docs/patterns/retrieval-evaluation.md): candidate pattern for the next search pilot.
+- [2026-12-10 evidence review](research/2026-12-10-harness-review.md): sources, decisions and limitations.
+
 ## First child project
 
 The first practical test for this factory will be a vehicle papercraft agent. It will be used to validate whether the factory can create a small, understandable, maintainable agent repository without accumulating one giant prompt.

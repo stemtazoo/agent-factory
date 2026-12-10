@@ -31,3 +31,5 @@ Before generating files, define:
 - what belongs in project state
 
 After the first real task, audit the repository before adding more structure.
+
+For projects that need tools, retrieval or multi-session operation, consult the [evidence-led harness pattern](../../docs/patterns/evidence-led-harness.md). For search projects, consider the [retrieval evaluation pattern](../../docs/patterns/retrieval-evaluation.md). Add project-specific evaluation fixtures and handoff records only when needed.

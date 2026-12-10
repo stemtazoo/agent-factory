@@ -46,6 +46,8 @@ Prefer links and short summaries over maintaining multiple full copies of the sa
 
 For recurring defects, use the [repeated-failure validation pattern](../patterns/repeated-failure-validation.md) to choose a small pilot and keep unverified work actionable.
 
+For new or materially changed workflows, consider the [evidence-led harness pattern](../patterns/evidence-led-harness.md): baseline, representative evaluation, tool authority, continuity and rollback. Apply only the checks relevant to the agent's risk and scope.
+
 ## Vendor freshness
 
 - Are vendor-specific assumptions still current?
