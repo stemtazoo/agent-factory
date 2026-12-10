@@ -48,3 +48,15 @@ agents:
       - First-phase design separates concise agent instructions, analysis workflows, acceptance checks, and project state.
       - Article publication rules remain in stemtazoo.github.io; content overlap audits remain in study-site-audit.
       - Import and analysis scripts await a real-export pilot.
+
+  - name: study-site-search
+    repository: stemtazoo/study-site-search
+    purpose: Reliably discover existing FE, SG, DS, and GK articles through reproducible read-only retrieval and evaluation.
+    status: active
+    architecture_version: "0.1"
+    first_registered: "2026-12-10"
+    last_reviewed: "2026-12-10"
+    notes:
+      - Owns derived indexes, search implementation, evaluation fixtures and results.
+      - Article source, editorial decisions, audit and analytics remain with their existing owners.
+      - Initial inventory and path diagnostic are proposed in child PR 1; full-text and held-out evaluation pending.
