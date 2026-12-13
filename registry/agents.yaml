@@ -60,3 +60,16 @@ agents:
       - Owns derived indexes, search implementation, evaluation fixtures and results.
       - Article source, editorial decisions, audit and analytics remain with their existing owners.
       - Initial inventory and path diagnostic are proposed in child PR 1; full-text and held-out evaluation pending.
+
+  - name: blog-orchestrator
+    repository: stemtazoo/blog-orchestrator
+    purpose: Coordinate existing blog capabilities and select the smallest verifiable workflow for user goals.
+    status: active
+    architecture_version: "0.1"
+    first_registered: "2026-12-13"
+    last_reviewed: "2026-12-13"
+    notes:
+      - Phase 1 foundation merged in child PR 1 at 0c6f62cfd9a9c45d559b143e7b1c24ce5d0f32eb.
+      - Owns routing, cross-owner coordination and completion reporting; domain owners retain canonical rules and outputs.
+      - Inline roles and deterministic tools first; independent worker runtime and comparative evaluation pending.
+      - Initial real-task audit pending; no reusable methodology promoted yet.
