@@ -67,7 +67,7 @@ Before creating a child agent:
 3. Decide what must always be loaded and what should be loaded only on demand.
 4. Start with the smallest viable structure.
 5. Create clear acceptance criteria.
-6. Register the agent in `registry/agents.yaml`.
+6. Register public agents in `registry/agents.yaml`; register private agents only in their authorized private workspace.
 7. Perform an initial audit after the first real task.
 
 Use `templates/project-agent/` as the default starting point unless another template clearly fits better.
@@ -95,8 +95,12 @@ Do not rewrite an agent merely to match a newer style if the current structure i
 - `docs/patterns/`: reusable implementation patterns
 - `docs/audit/`: audit and migration guidance
 - `templates/`: starting structures for new agents
-- `registry/`: inventory of managed agents
+- `registry/`: inventory of public agents
 - `research/`: dated research notes and methodology changes
+
+## Public sharing boundary
+
+Keep reusable methodology here. Keep non-public project names, links, exact identifiers, data and operational evidence in the authorized private owner workspace. Publish generalized findings or clearly synthetic examples only. Review proposed public files, commit messages, PR titles/bodies/diffs, issues, comments and attachments before publishing. If a suspected secret is already present, stop and handle it separately rather than reproducing it in an ordinary cleanup PR.
 
 ## Change discipline
 

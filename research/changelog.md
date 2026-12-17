@@ -74,7 +74,7 @@ Not promoted:
 
 ## 2026-11-02 — Repeated UI defects: reuse and executable evidence pilot
 
-Observed in the study site: two teaching aids did not visually distinguish their
+Observed in a child project: two teaching aids did not visually distinguish their
 selected examples; the next operation after prediction was unclear; another aid's
 controls overflowed on a smartphone. Existing teaching rules already asked for
 selection state, clear actions and narrow-screen verification. Source review and
@@ -87,10 +87,8 @@ Run actual Jekyll output through Chromium at 320/390/1280px in a separate Action
 workflow, with screenshots, traces, explicit uncovered articles and manual
 follow-up owned by the PR author/reviewer.
 
-Implementation and current evidence:
-[stemtazoo.github.io PR #595](https://github.com/stemtazoo/stemtazoo.github.io/pull/595).
-The PR is the authority for CI results and remaining checks; this entry does not
-claim deployment, real-device or screen-reader verification.
+Keep implementation evidence and follow-up with the child owner.
+This entry does not claim deployment, real-device or screen-reader verification.
 
 Method: [repeated-failure validation](../docs/patterns/repeated-failure-validation.md).
 No always-on rules or global templates are expanded. Other registered agents are

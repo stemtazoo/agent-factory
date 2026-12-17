@@ -51,6 +51,10 @@ agent-factory/
 - [Retrieval and search evaluation](docs/patterns/retrieval-evaluation.md): candidate pattern for the next search pilot.
 - [2026-12-10 evidence review](research/2026-12-10-harness-review.md): sources, decisions and limitations.
 
+## What belongs here
+
+This public repository contains reusable agent-design guidance, templates, illustrative examples and the public agent directory. Project-specific operation and evidence belong with their owners. Non-public source material is not required to apply the patterns here.
+
 ## First child project
 
 The first practical test for this factory will be a vehicle papercraft agent. It will be used to validate whether the factory can create a small, understandable, maintainable agent repository without accumulating one giant prompt.
